@@ -1,0 +1,31 @@
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+}
+
+form {
+  width: 350px;
+  margin: auto;
+  background: skyblue;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+input[type="submit"] {
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 8px;
+}
